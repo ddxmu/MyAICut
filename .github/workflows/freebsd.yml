@@ -15,6 +15,7 @@ on:
     paths:
       - .github/workflows/freebsd.yml
       - packaging/freebsd/**
+      - packaging/linux/**
       - packaging/env.sh
   schedule:
     - cron: "37 2 * * *"
@@ -35,3 +36,4 @@ jobs:
       craft-fonts-ref: b076417b5880bd4154bd22f00695b1d28c6bea83
       skip-tests: true
       run-package-check: true
+      runtime-packages: alsa-lib
