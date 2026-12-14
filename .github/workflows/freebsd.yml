@@ -15,6 +15,7 @@ on:
     paths:
       - .github/workflows/freebsd.yml
       - packaging/freebsd/**
+      - packaging/linux/**
       - packaging/env.sh
   schedule:
     - cron: "37 2 * * *"
